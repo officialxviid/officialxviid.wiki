@@ -2,7 +2,7 @@
 
 ### Overview
 
-XVIID was founded on May 1 2020 by a nation in Bandung who develops, manufactures, licenses and supports various products and services related to computers.
+XVIID was founded on May 1 2020 in Bandung-Indonesia who develops, manufactures, licenses and supports various products and services related to computers.
 
 ### Vision
 

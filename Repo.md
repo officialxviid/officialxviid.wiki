@@ -1,2 +1,2 @@
-[![https://github.com/officialxviid/disgester](https://raw.githubusercontent.com/officialxviid/officialxviid/main/assets/disgester/banner.png)]()
-[![https://github.com/officialxviid/ci4favicon](https://raw.githubusercontent.com/officialxviid/officialxviid/main/assets/ci4favicon/banner.png)]()
+[![Disgester](https://raw.githubusercontent.com/officialxviid/officialxviid/main/assets/disgester/banner.png)](https://github.com/officialxviid/disgester)
+[![CI4Favicon](https://raw.githubusercontent.com/officialxviid/officialxviid/main/assets/ci4favicon/banner.png)](https://github.com/officialxviid/ci4favicon)

@@ -1,4 +1,4 @@
-<p><b>Find Us</b></p>
+**Find Us**
 
 <p>
   <a href="https://twitter.com/officialxviid/" rel="nofollow">

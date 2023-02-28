@@ -1,1 +1,1 @@
-Copyright © 2022 [XVIID](https://xviid.net)
+Powered by [XVIID](https://xviid.net) 2020
